@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+<path d="M32 51H480V461H32Z" fill="#101C36" stroke="#101C36" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 51H480V461H32Z" fill="#101C36" stroke="#E0372E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="87" cy="145" r="11" fill="#E0372E"/>
+<circle cx="423" cy="145" r="11" fill="#E0372E"/>
+<circle cx="87" cy="365" r="11" fill="#E0372E"/>
+<circle cx="423" cy="365" r="11" fill="#E0372E"/>
+<rect x="98" y="135" width="316" height="242" fill="#E0372E"/>
+<rect x="112" y="150" width="288" height="214" fill="#101C36"/>
+<g transform="translate(172 260) rotate(0) scale(1)">
+<path d="M-38 -90H38V13L0 80 -38 13Z" fill="#FFB425"/>
+<rect x="-22" y="-70" width="44" height="35" fill="#E0372E"/>
+</g>
+<g transform="translate(256 260) rotate(0) scale(1)">
+<path d="M-38 -90H38V13L0 80 -38 13Z" fill="#FFB425"/>
+<rect x="-22" y="-70" width="44" height="35" fill="#E0372E"/>
+</g>
+<g transform="translate(340 260) rotate(0) scale(1)">
+<path d="M-38 -90H38V13L0 80 -38 13Z" fill="#FFB425"/>
+<rect x="-22" y="-70" width="44" height="35" fill="#E0372E"/>
+</g>
+<rect x="68" y="80" width="375" height="17" fill="#FFB425"/>
+<rect x="68" y="420" width="375" height="17" fill="#FFB425"/>
+</svg>

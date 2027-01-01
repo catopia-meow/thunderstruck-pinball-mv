@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 1024 512">
+<g id="plate">
+<path d="M701.23 435.99L588.37 414.52L505.71 498.97L428.79 411.06L314.05 433.17L324.55 355.88L98.6 390.47L171.8 316.11L89.79 278.22L225.1 237.37L60.57 169.97L255.12 167.84L223.65 94.39L353.46 105.2L406.11 36.21L515.41 124.21L628.06 39.74L680.09 105.56L811.56 96.37L768.68 172.5L964.13 176.11L804.42 240.61L935.99 283.54L847.72 319.98L916.54 394.84L692.5 357.16Z" fill="#101C36" stroke="#F6E3BA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(513 256) rotate(0) scale(1)">
+<rect x="-485" y="55" width="964" height="14" fill="#F6E3BA"/>
+</g>
+<g transform="translate(513 256) rotate(0) scale(1)">
+<rect x="-485" y="31" width="962" height="11" fill="#F6E3BA"/>
+</g>
+<g transform="translate(513 256) rotate(0) scale(1)">
+<rect x="-485" y="7" width="960" height="8" fill="#F6E3BA"/>
+</g>
+<g transform="translate(185 115) rotate(0) scale(0.9)">
+<path d="M0 -30 Q3 -6 6 -4L27 0 Q6 2 4 5L0 31Q-3 5 -5 4L-26 0 Q-6 -2 -4 -4Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(829 408) rotate(0) scale(1.1)">
+<path d="M0 -30 Q3 -6 6 -4L27 0 Q6 2 4 5L0 31Q-3 5 -5 4L-26 0 Q-6 -2 -4 -4Z" fill="#F6E3BA"/>
+</g>
+</g>
+<g id="depth">
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-377 -97.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#101C36" stroke="#101C36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#101C36" stroke="#101C36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#101C36" stroke="#101C36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#101C36" stroke="#101C36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-374 -101.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-371 -105.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-368 -109.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-365 -113.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-362 -117.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-359 -121.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-356 -125.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+<g id="face">
+<g transform="translate(512 256) rotate(0) skewX(-11) translate(-356 -128.5) scale(1.59 1.58)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 0H76L98 20V62L83 76 100 87V130L76 150H0Z M34 29V62H63V29Z M34 89V121H65V89Z" fill="#F6E3BA" stroke="#101C36" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#F6E3BA" stroke="#101C36" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 10) rotate(0) scale(1)">
+<path d="M22 0H78L100 21V129L78 150H22L0 129V21Z M35 31V119H65V31Z" fill="#F6E3BA" stroke="#101C36" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M0 0H34L52 63 69 0H100V150H72V69L57 118H45L28 69V150H0Z" fill="#F6E3BA" stroke="#101C36" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+</svg>

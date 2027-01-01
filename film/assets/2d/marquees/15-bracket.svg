@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 768 384">
+<g id="paint">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<path d="M-342 -75L-213 -100 -178 -137H178L213 -100 342 -75V75L218 100 174 137H-174L-214 100 -342 75Z" fill="#101C36" stroke="#101C36" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-342 -75L-213 -100 -178 -137H178L213 -100 342 -75V75L218 100 174 137H-174L-214 100 -342 75Z" fill="#101C36" stroke="#FFB425" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<rect x="-104" y="114" width="208" height="6" fill="#FFB425"/>
+</g>
+<g transform="scale(1 -1)">
+<rect x="-104" y="114" width="208" height="6" fill="#FFB425"/>
+</g>
+<g transform="scale(1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="-18" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="6" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="30" width="32" height="10" fill="#FFB425"/>
+</g>
+<g transform="scale(-1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="-18" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="6" width="32" height="10" fill="#FFB425"/>
+<rect x="245" y="30" width="32" height="10" fill="#FFB425"/>
+</g>
+</g>
+</g>
+<g id="light">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<g transform="scale(1 1)">
+<path d="M65 -64L111 -14 188 -60M140 -33L128 61 61 104" fill="none" stroke="#F6E3BA" stroke-width="22"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M65 -64L111 -14 188 -60M140 -33L128 61 61 104" fill="none" stroke="#F6E3BA" stroke-width="22"/>
+</g>
+<g transform="translate(0 0) rotate(0) scale(3)">
+<path d="M0 -30 Q3 -6 6 -4L27 0 Q6 2 4 5L0 31Q-3 5 -5 4L-26 0 Q-6 -2 -4 -4Z" fill="#E0372E"/>
+</g>
+<g transform="scale(1 1)">
+<circle cx="220" cy="0" r="9" fill="#E0372E"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+<g transform="scale(-1 1)">
+<circle cx="220" cy="0" r="9" fill="#E0372E"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+</g>
+</g>
+</svg>

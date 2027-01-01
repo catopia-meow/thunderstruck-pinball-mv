@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="768" viewBox="0 0 160 240">
+<g id="figure">
+<g transform="translate(30 40) rotate(0) scale(1)">
+<path d="M20 0H80L100 20V59L85 74 100 89V130L80 150H20L0 130V89L15 74 0 59V20Z M33 28V60H67V28Z M33 88V122H67V88Z" fill="#F6E3BA" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+</svg>

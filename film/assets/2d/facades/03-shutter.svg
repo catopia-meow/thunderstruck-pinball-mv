@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 512 512">
+<g id="wall">
+<rect x="0" y="0" width="512" height="512" fill="#F6E3BA"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(256 0) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(0 128) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(256 128) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(0 256) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(256 256) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(0 384) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+<g transform="translate(256 384) rotate(0) scale(1)">
+<rect x="4" y="4" width="248" height="120" fill="#101C36"/>
+<path d="M12 12H241L224 110H24Z" fill="#E0372E"/>
+<path d="M21 20H218L195 79H32Z" fill="#F6E3BA"/>
+<rect x="29" y="87" width="178" height="8" fill="#101C36"/>
+</g>
+</g>
+<g id="grille">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(256 0) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(0 128) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(256 128) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(0 256) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(256 256) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(0 384) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+<g transform="translate(256 384) rotate(0) scale(1)">
+<g transform="translate(55 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(77 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(99 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(121 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(143 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<g transform="translate(165 31) skewX(-14)">
+<rect x="0" y="0" width="6" height="36" fill="#101C36"/>
+</g>
+<circle cx="16" cy="110" r="5" fill="#F6E3BA"/>
+<circle cx="237" cy="110" r="5" fill="#F6E3BA"/>
+</g>
+</g>
+<g id="windows">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(256 0) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(0 128) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(256 128) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(0 256) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(256 256) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(0 384) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+<g transform="translate(256 384) rotate(0) scale(1)">
+<rect x="198" y="88" width="19" height="8" fill="#FFB425"/>
+<rect x="43" y="103" width="105" height="6" fill="#FFB425"/>
+</g>
+</g>
+</svg>

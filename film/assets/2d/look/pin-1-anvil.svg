@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="1024" viewBox="0 0 256 1024">
+<g id="shaft">
+<path d="M86 90H170V702H86Z" fill="#101C36" id="shaft-outline"/>
+<rect x="101" y="156" width="54" height="484" fill="#F6E3BA"/>
+<rect x="131" y="156" width="24" height="484" fill="#FFB425"/>
+<rect x="146" y="156" width="9" height="484" fill="#E0372E"/>
+<rect x="103" y="157" width="52" height="26" fill="#101C36"/>
+<path d="M101 540l54 -18v12l-54 18Z" fill="#101C36"/>
+<path d="M101 568l54 -18v12l-54 18Z" fill="#101C36"/>
+<path d="M101 596l54 -18v12l-54 18Z" fill="#101C36"/>
+</g>
+<g id="base">
+<path d="M55 640H201L219 671V735L204 751V940L230 966V1024H26V966L52 940V751L37 735V671Z" fill="#101C36" id="base-outline"/>
+<rect x="53" y="669" width="150" height="48" fill="#FFB425"/>
+<rect x="53" y="669" width="150" height="10" fill="#F6E3BA"/>
+<rect x="69" y="754" width="118" height="173" fill="#FFB425"/>
+<rect x="69" y="770" width="118" height="13" fill="#101C36"/>
+<rect x="69" y="801" width="118" height="13" fill="#101C36"/>
+<rect x="69" y="832" width="118" height="13" fill="#101C36"/>
+<rect x="69" y="863" width="118" height="13" fill="#101C36"/>
+<rect x="69" y="894" width="118" height="13" fill="#101C36"/>
+<rect x="79" y="754" width="13" height="173" fill="#F6E3BA"/>
+<rect x="48" y="973" width="160" height="33" fill="#E0372E"/>
+<circle cx="71" cy="989" r="10" fill="#101C36"/>
+<circle cx="185" cy="989" r="10" fill="#101C36"/>
+</g>
+<g id="head">
+<path d="M46 0H210L225 22V77L197 100H171L163 149H93L85 100H59L31 77V22Z" fill="#101C36" id="head-outline"/>
+<path d="M45 24H211V63L193 77H63L45 63Z" fill="#FFB425"/>
+<path d="M64 37H192V48H64Z" fill="#F6E3BA"/>
+<path d="M92 77H164L149 106H107Z" fill="#E0372E"/>
+<rect x="93" y="0" width="70" height="9" fill="#E0372E"/>
+</g>
+</svg>

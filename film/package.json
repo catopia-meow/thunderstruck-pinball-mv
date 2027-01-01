@@ -1,0 +1,21 @@
+{
+  "name": "pinball-thunder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinball Thunder | 霹雳弹珠台 · Silent frame renderer",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "preview": "node tools/serve.mjs",
+    "render": "node tools/render.mjs",
+    "encode": "node tools/encode.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

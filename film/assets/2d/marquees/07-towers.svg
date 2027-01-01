@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 768 384">
+<g id="paint">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<path d="M-350 -120L-173 -100 -124 -140H124L173 -100 350 -120 315 0 350 120 181 94 124 140H-124L-181 94 -350 120 -315 0Z" fill="#101C36" stroke="#101C36" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-350 -120L-173 -100 -124 -140H124L173 -100 350 -120 315 0 350 120 181 94 124 140H-124L-181 94 -350 120 -315 0Z" fill="#101C36" stroke="#E0372E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<rect x="-104" y="114" width="208" height="6" fill="#E0372E"/>
+</g>
+<g transform="scale(1 -1)">
+<rect x="-104" y="114" width="208" height="6" fill="#E0372E"/>
+</g>
+<g transform="scale(1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="-18" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="6" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="30" width="32" height="10" fill="#E0372E"/>
+</g>
+<g transform="scale(-1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="-18" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="6" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="30" width="32" height="10" fill="#E0372E"/>
+</g>
+</g>
+</g>
+<g id="light">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<g transform="translate(-111 16)">
+<rect x="-39" y="-69" width="78" height="135" fill="#F6E3BA"/>
+<rect x="-40" y="-50" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-27" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-4" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="19" width="82" height="12" fill="#101C36"/>
+<path d="M-40 -79L0 -102 40 -79Z" fill="#FFB425"/>
+</g>
+<g transform="translate(0 -14)">
+<rect x="-39" y="-69" width="78" height="135" fill="#F6E3BA"/>
+<rect x="-40" y="-50" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-27" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-4" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="19" width="82" height="12" fill="#101C36"/>
+<path d="M-40 -79L0 -102 40 -79Z" fill="#FFB425"/>
+</g>
+<g transform="translate(111 16)">
+<rect x="-39" y="-69" width="78" height="135" fill="#F6E3BA"/>
+<rect x="-40" y="-50" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-27" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="-4" width="82" height="12" fill="#101C36"/>
+<rect x="-40" y="19" width="82" height="12" fill="#101C36"/>
+<path d="M-40 -79L0 -102 40 -79Z" fill="#FFB425"/>
+</g>
+<g transform="scale(1 1)">
+<circle cx="220" cy="0" r="9" fill="#FFB425"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+<g transform="scale(-1 1)">
+<circle cx="220" cy="0" r="9" fill="#FFB425"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 768 384">
+<g id="paint">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<path d="M-291 -132H291L342 -81V81L291 132H-291L-342 81V-81Z" fill="#101C36" stroke="#101C36" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-291 -132H291L342 -81V81L291 132H-291L-342 81V-81Z" fill="#101C36" stroke="#E0372E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<rect x="-104" y="114" width="208" height="6" fill="#E0372E"/>
+</g>
+<g transform="scale(1 -1)">
+<rect x="-104" y="114" width="208" height="6" fill="#E0372E"/>
+</g>
+<g transform="scale(1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="-18" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="6" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="30" width="32" height="10" fill="#E0372E"/>
+</g>
+<g transform="scale(-1 1)">
+<rect x="245" y="-42" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="-18" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="6" width="32" height="10" fill="#E0372E"/>
+<rect x="245" y="30" width="32" height="10" fill="#E0372E"/>
+</g>
+</g>
+</g>
+<g id="light">
+<g transform="translate(384 192) rotate(0) scale(1)">
+<path d="M-17 100V17L-111 -34 -124 -7 -164 -91 -65 -82 -88 -58 0 -11 89 -58 71 -85 164 -91 122 -7 110 -31 17 17V100Z" fill="#F6E3BA"/>
+<circle cx="0" cy="49" r="8" fill="#FFB425"/>
+<g transform="scale(1 1)">
+<circle cx="220" cy="0" r="9" fill="#FFB425"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+<g transform="scale(-1 1)">
+<circle cx="220" cy="0" r="9" fill="#FFB425"/>
+<circle cx="220" cy="29" r="6" fill="#F6E3BA"/>
+<circle cx="220" cy="-29" r="6" fill="#F6E3BA"/>
+</g>
+</g>
+</g>
+</svg>

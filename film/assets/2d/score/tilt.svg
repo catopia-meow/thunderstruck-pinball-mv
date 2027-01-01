@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="768" viewBox="0 0 160 240">
+<g id="warning">
+<g transform="translate(18 37) rotate(0) scale(0.27)">
+<g transform="scale(1 2.95)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-3 0H103V33H68V150H31V33H-3Z" fill="#FFB425" stroke="#101C36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(118 0) rotate(0) scale(1)">
+<path d="M13 0H87V28H68V122H87V150H13V122H32V28H13Z" fill="#FFB425" stroke="#101C36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(236 0) rotate(0) scale(1)">
+<path d="M0 0H37V119H100L96 150H0Z" fill="#FFB425" stroke="#101C36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+<g transform="translate(354 0) rotate(0) scale(1)">
+<path d="M-3 0H103V33H68V150H31V33H-3Z" fill="#FFB425" stroke="#101C36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+<rect x="19" y="169" width="122" height="12" fill="#E0372E"/>
+<rect x="29" y="186" width="102" height="4" fill="#E0372E"/>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>《霹雳弹珠台》逐帧预览</title>
+<style>
+  body { margin: 0; background: #111; color: #ddd; font: 14px/1.6 system-ui, sans-serif; }
+  canvas { display: block; width: 100vw; aspect-ratio: 16/9; }
+  p { margin: 8px 16px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js" } }</script>
+<canvas id="c"></canvas>
+<p id="info">正在搭台</p>
+<script type="module">
+  import { Film } from './src/film.js';
+  import { END } from './src/timeline.js';
+  const q = new URLSearchParams(location.search);
+  const height = Number(q.get('h') ?? 1080);
+  const film = await Film.open(document.getElementById('c'), { height, width: Math.round((height * 16) / 9), samples: Number(q.get('n') ?? 2) });
+  const info = document.getElementById('info');
+  const bound = frame => Math.min(END - 1, Math.max(0, frame));
+  let f = bound(Number(q.get('f') ?? 0));
+  let playback = null;
+  const show = () => {
+    film.draw(f);
+    info.textContent = `F${f}　空格播放/暂停 · ← → 逐帧 · Shift 跳十帧　|　Space play/pause · ← → step · Shift ×10`;
+  };
+  addEventListener('keydown', (e) => {
+    if (![' ', 'ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+    e.preventDefault();
+    if (e.key === ' ' && e.repeat) return;
+    if (playback !== null) {
+      cancelAnimationFrame(playback);
+      playback = null;
+      if (e.key === ' ') return;
+    }
+    if (e.key === ' ') {
+      playback = requestAnimationFrame(tick);
+      return;
+    }
+    f = bound(f + (e.key === 'ArrowRight' ? 1 : -1) * (e.shiftKey ? 10 : 1));
+    show();
+  });
+  const tick = () => {
+    f = (f + 1) % END;
+    show();
+    playback = requestAnimationFrame(tick);
+  };
+  window.film = film;
+  if (!q.has('render')) show();
+  window.ready = true;
+</script>
+</html>

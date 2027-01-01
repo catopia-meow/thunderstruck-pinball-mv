@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 1600 900">
+<g id="feet">
+<path d="M0 372L234 722 189 578 412 792 467 693 561 861 750 900H0Z" fill="#101C36"/>
+<path d="M0 421L158 670 22 548 94 706 0 604Z" fill="#E0372E"/>
+<path d="M0 530L47 621 5 593 236 862 112 752 180 853 0 706Z" fill="#FFB425"/>
+<path d="M0 599L108 729 0 632Z" fill="#F6E3BA"/>
+<path d="M260 597L361 682 348 629 453 814 398 751 412 844Z" fill="#FFB425" stroke="#101C36" stroke-width="10"/>
+<path d="M236 716L397 897 274 849 342 918 180 918 189 876 90 793 231 835Z" fill="#E0372E"/>
+<g transform="translate(1600 0) scale(-1 1)">
+<path d="M0 372L234 722 189 578 412 792 467 693 561 861 750 900H0Z" fill="#101C36"/>
+<path d="M0 421L158 670 22 548 94 706 0 604Z" fill="#E0372E"/>
+<path d="M0 530L47 621 5 593 236 862 112 752 180 853 0 706Z" fill="#FFB425"/>
+<path d="M0 599L108 729 0 632Z" fill="#F6E3BA"/>
+<path d="M260 597L361 682 348 629 453 814 398 751 412 844Z" fill="#FFB425" stroke="#101C36" stroke-width="10"/>
+<path d="M236 716L397 897 274 849 342 918 180 918 189 876 90 793 231 835Z" fill="#E0372E"/>
+</g>
+</g>
+<g id="fragments">
+<g transform="translate(102 638) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(157 652) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(212 666) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(267 680) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(1600 0) scale(-1 1)">
+<g transform="translate(102 638) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(157 652) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(212 666) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+<g transform="translate(267 680) rotate(-30) scale(0.85)">
+<path d="M0 35L20 31 22 64 7 62Z" fill="#F6E3BA"/>
+</g>
+</g>
+</g>
+</svg>
